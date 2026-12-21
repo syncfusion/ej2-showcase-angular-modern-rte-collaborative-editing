@@ -1,0 +1,18 @@
+<label for="collab-url" class="toolbar-label">⚡ Share Collaboration URL</label>
+<div class="room-url-container">
+  <ejs-textbox
+    id="collab-url"
+    type="text"
+    width="320px"
+    [readonly]="true"
+    cssClass="e-small"
+    [value]="collaborationUrl"
+  ></ejs-textbox>
+  <button
+    ejs-button
+    cssClass="copy-button e-small"
+    (click)="handleCopyLink()"
+    title="Copy collaboration link"
+    [iconCss]="copied ? 'e-icons e-check' : 'e-icons e-copy'"
+  ></button>
+</div>
