@@ -1,0 +1,16 @@
+<div class="app">
+  <app-header></app-header>
+  <app-hero></app-hero>
+
+  @if (isReady && adapter) {
+    <app-editor-workspace
+      [roomId]="roomId"
+      [isConnected]="isConnected"
+      [currentUser]="currentUser"
+      [adapter]="adapter"
+      [seedHtml]="seedHtml"
+    ></app-editor-workspace>
+  } @else {
+    <app-loading-spinner text="Initializing collaboration..."></app-loading-spinner>
+  }
+</div>

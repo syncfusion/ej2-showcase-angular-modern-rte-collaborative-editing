@@ -1,0 +1,53 @@
+<div class="editor-container">
+  <div class="toolbar-area">
+    <ejs-toolbar cssClass="editor-toolbar">
+      <e-items>
+        <e-item align="Left" type="Input">
+          <ng-template #template>
+            <div class="collaboration-toolbar-wrapper">
+              <div class="toolbar-section-left" app-collaboration-option [roomId]="roomId"></div>
+              <div class="toolbar-section-right" app-connection-status [isConnected]="isConnected"></div>
+            </div>
+          </ng-template>
+        </e-item>
+        <e-item align="Right" type="Input">
+          <ng-template #template>
+            <div class="toolbar-right">
+              <button
+                ejs-dropdownbutton
+                cssClass="export-button e-small"
+                iconCss="e-icons e-download"
+                content="Export"
+                (select)="handleExport($event)"
+              >
+                <e-dropdownbuttonitems>
+                  <e-dropdownbuttonitem text="Export as JSON" id="export-json" iconCss="e-icons e-download"></e-dropdownbuttonitem>
+                  <e-dropdownbuttonitem text="Export as HTML" id="export-html" iconCss="e-icons e-download"></e-dropdownbuttonitem>
+                  <e-dropdownbuttonitem text="Export as Markdown" id="export-markdown" iconCss="e-icons e-download"></e-dropdownbuttonitem>
+                </e-dropdownbuttonitems>
+              </button>
+            </div>
+          </ng-template>
+        </e-item>
+      </e-items>
+    </ejs-toolbar>
+  </div>
+
+  <div class="editor-area">
+    <ejs-richtexteditor-ui
+      #editor
+      id="modern-rte"
+      [height]="editorSettings.height"
+      [extensions]="editorSettings.extensions"
+      [collaborationSettings]="editorSettings.collaborationSettings"
+      [commentSettings]="editorSettings.commentSettings"
+      [trackChangesSettings]="editorSettings.trackChangesSettings"
+      [versionHistorySettings]="editorSettings.versionHistorySettings"
+      [value]="editorSettings.value"
+      [valueFormat]="editorSettings.valueFormat"
+      [toolbarSettings]="editorSettings.toolbarSettings"
+      [quickToolbarSettings]="editorSettings.quickToolbarSettings"
+      [placeholder]="editorSettings.placeholder"
+    ></ejs-richtexteditor-ui>
+  </div>
+</div>

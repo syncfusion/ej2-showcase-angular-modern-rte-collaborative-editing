@@ -1,0 +1,13 @@
+/* Global application styles, in the same order as the TypeScript sample */
+@import "../node_modules/@syncfusion/ej2-tailwind3-theme/styles/sidebar/index.css";
+@import "../node_modules/@syncfusion/ej2-tailwind3-theme/styles/list-view/index.css";
+@import "../node_modules/@syncfusion/ej2-tailwind3-theme/styles/avatar/index.css";
+@import "../node_modules/@syncfusion/ej2-tailwind3-theme/styles/timeline/index.css";
+@import "../node_modules/@syncfusion/ej2-tailwind3-theme/styles/badge/index.css";
+@import "../node_modules/@syncfusion/ej2-tailwind3-theme/styles/richtexteditor-ui/index.css";
+@import "./styles/colors.css";
+@import "./styles/typography.css";
+@import "./styles/spacing.css";
+@import "./styles/theme.css";
+@import "./styles/globals.css";
+@import "./styles/app.css";
